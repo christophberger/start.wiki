@@ -29,7 +29,9 @@ So how does this fit together?
 Easy. 
 
 First, you define the flags you need. 
+
 Second you define your commands and subcommands. 
+
 That's it. Now you have commands, flags, environment variables, and config file entries ready to use!
 
 Find out more
