@@ -5,8 +5,8 @@ What is it for?
 ---------------
 To help you quickly creating a command line program with commands, subcommands, flags, env vars, and config file.
 
-Caveats
--------
+Caveat
+------
 This libary is highly biased towards my personal preferences. It might not match your requirements. I do not aim at delivering a one-size-fits-all library; however, suggestions for new features are always welcome.
 
 Why another command line library?
